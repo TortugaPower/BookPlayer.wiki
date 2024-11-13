@@ -18,6 +18,7 @@ To create these, there are several tools at your disposal:
 - [AudiobookConverter](https://github.com/yermak/AudioBookConverter/releases) (Windows, Mac, Free)
 - [Audiobook Creator](http://www.audiobookcreator.de/en/index.html) (Windows, Free, requires iTunes or Quicktime installed) 
 - [fre:ac](https://www.freac.org) (Windows, Mac, Linux, Free)
+- [Audiobook Builder](https://apps.apple.com/us/app/audiobook-builder-2/id1437681957?mt=12) (Mac, Free trial available [from their website](https://www.splasm.com/audiobookbuilder))
 
 We do not have any affiliation with any of these tools. If you find something that works better for you, please tell us so we can extend our list.
 
