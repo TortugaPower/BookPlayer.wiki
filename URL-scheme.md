@@ -14,7 +14,11 @@ We currently support the following actions:
 
 ## play
 
-Resumes playback of the last book played
+Resumes playback of the last book played. This action has three optional parameters
+
+* `showPlayer` - determines if the app should show the player screen
+* `autoplay` - if you set this to false, it won't actually play
+* `identifier` - relative path to the book you want to play
 
 ### Example
 
